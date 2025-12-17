@@ -1,0 +1,13 @@
+numpy==1.26.4
+mediapipe
+ultralytics
+moviepy
+fastapi
+uvicorn[standard]
+python-multipart
+requests
+pillow
+python-dotenv
+flask
+httpx
+pydantic
